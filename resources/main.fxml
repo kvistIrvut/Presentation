@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="logic.MainController"
+            stylesheets="/styles/slideStyle.css"
+            >
+
+    <center>
+        <StackPane fx:id="contentPane"/>
+    </center>
+
+    <bottom>
+        <HBox spacing="100" alignment="CENTER">
+            <Label fx:id="slideLabel"
+             text="0 / 0"
+             styleClass="label-content"  
+            />
+        </HBox>
+    </bottom>
+
+</BorderPane>
