@@ -3,13 +3,31 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.control.*?>
 
-<VBox alignment="CENTER" spacing="20"
+<VBox alignment="CENTER" spacing="100"
       xmlns:fx="http://javafx.com/fxml"
       stylesheets="/styles/slideStyle.css"
       >
 
-    <Label text="Привет"
-           styleClass="label-content"
+    <Label text="Пара слов о фреймворке JavaFx"
+           styleClass="label-title"
            />
+
+    <VBox alignment = "CENTER_RIGHT" spacing= "20"
+      xmlns:fx="http://javafx.com/fxml"
+      stylesheets="/styles/slideStyle.css"
+      >
+        
+      <Label text="Подготовили:"
+      styleClass="label-content"
+      />
+
+      <Label text="Касимов Александр 5030102/40004"
+      styleClass="label-content"
+      />
+      <Label text="Хохлова Екатерина 5030102/40002"
+      styleClass="label-content"
+      />
+        
+    </VBox>
 
 </VBox>

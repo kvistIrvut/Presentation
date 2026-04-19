@@ -13,12 +13,12 @@
     </center>
 
     <bottom>
-        <HBox spacing="100" alignment="CENTER">
-            <Label fx:id="slideLabel"
-             text="0 / 0"
-             styleClass="label-content"  
-            />
-        </HBox>
+        <VBox alignment="BOTTOM_LEFT">
+        <Label fx:id="slideLabel"
+            text="0 / 0"
+            styleClass="label-content"  
+        /> 
+        </VBox>
     </bottom>
 
 </BorderPane>
