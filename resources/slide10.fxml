@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="18"
+      xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="logic.Slide10Controller"
+      styleClass="root,slide-root">
+
+    <children>
+
+        <Label text="Свойства и биндинги"
+               styleClass="label-title"
+               wrapText="true"
+               maxWidth="1400"/>
+
+        <VBox alignment="CENTER_LEFT" spacing="12" maxWidth="1400" styleClass="content-box">
+            <children>
+                <Label text="• JavaFX использует наблюдаемые свойства"
+                       styleClass="label-content" wrapText="true" maxWidth="1400"/>
+                <Label text="• Значения можно связывать между собой"
+                       styleClass="label-content" wrapText="true" maxWidth="1400"/>
+                <Label text="• Изменение одного элемента обновляет другой автоматически"
+                       styleClass="label-content" wrapText="true" maxWidth="1400"/>
+            </children>
+        </VBox>
+
+        <Slider fx:id="slider"
+                min="0"
+                max="100"
+                value="50"
+                showTickLabels="true"
+                showTickMarks="true"
+                majorTickUnit="25"
+                minorTickCount="4"
+                blockIncrement="1"
+                prefWidth="700"/>
+
+        <Label fx:id="valueLabel"
+               text="50"
+               styleClass="label-hint"
+               wrapText="true"
+               maxWidth="1200"/>
+
+        <Label text="Двигайте ползунок: подпись обновляется автоматически через binding"
+               styleClass="label-code"
+               wrapText="true"
+               maxWidth="1400"/>
+
+    </children>
+</VBox>

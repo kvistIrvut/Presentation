@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="18"
+      xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      styleClass="root,slide-root">
+    <children>
+        <Label text="Вывод"
+               styleClass="label-title"
+               wrapText="true"
+               maxWidth="1400"/>
+        <VBox alignment="CENTER_LEFT" spacing="12" maxWidth="1400" styleClass="content-box">
+            <children>
+                <Label text="• JavaFX помогает создавать GUI-приложения на Java"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Он объединяет интерфейс, события и стили"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Подходит для визуализации результатов вычислений"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Это полезный инструмент для прикладных задач"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+            </children>
+        </VBox>
+        <Label text="Спасибо за внимание"
+               styleClass="label-hint"
+               wrapText="true"
+               maxWidth="1400"/>
+    </children>
+</VBox>

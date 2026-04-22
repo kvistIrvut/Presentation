@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="18"
+      xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      styleClass="root,slide-root">
+    <children>
+        <Label text="Основные компоненты"
+               styleClass="label-title"
+               wrapText="true"
+               maxWidth="1400"/>
+        <VBox alignment="CENTER_LEFT" spacing="12" maxWidth="1400" styleClass="content-box">
+            <children>
+                <Label text="• Stage — главное окно приложения"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Scene — содержимое окна"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Node — любой элемент интерфейса"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Элементы образуют дерево объектов"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+            </children>
+        </VBox>
+        <Label text="Окно содержит сцену, а сцена содержит элементы"
+               styleClass="label-hint"
+               wrapText="true"
+               maxWidth="1400"/>
+    </children>
+</VBox>

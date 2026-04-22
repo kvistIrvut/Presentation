@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="16"
+      xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      styleClass="root,slide-root">
+    <children>
+        <Label text="Структура приложения"
+               styleClass="label-title"
+               wrapText="true"
+               maxWidth="1400"/>
+        <VBox alignment="CENTER_LEFT" spacing="12" maxWidth="1400" styleClass="content-box">
+            <children>
+                <Label text="1. Наследоваться от Application"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="2. Переопределить метод start()"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="3. Создать Scene и добавить элементы"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="4. Показать окно через stage.show()"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+            </children>
+        </VBox>
+        <Label text="Даже минимальное приложение уже открывает окно"
+               styleClass="label-hint"
+               wrapText="true"
+               maxWidth="1400"/>
+    </children>
+</VBox>
