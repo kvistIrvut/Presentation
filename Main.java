@@ -22,12 +22,8 @@ public class Main extends Application {
                     stage.setFullScreen(!stage.isFullScreen());
                     break;
                     
-                case LEFT: 
+                case DOWN: 
                     controller.prevSlide();
-                    break;
-
-                case RIGHT:
-                    controller.nextSlide();
                     break;
 
                 case UP:
