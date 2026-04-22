@@ -1,14 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.layout.*?>
-<?import javafx.scene.control.*?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER" spacing="20"
+<VBox alignment="CENTER" spacing="18"
+      xmlns="http://javafx.com/javafx/8"
       xmlns:fx="http://javafx.com/fxml"
-      stylesheets="/styles/slideStyle.css"
-      >
-
-    <Label text="Спасибо за внимание"
-           styleClass="label-content"/>
-
+      styleClass="root,slide-root">
+    <children>
+        <Label text="Зачем нужен JavaFX?"
+               styleClass="label-title"
+               wrapText="true"
+               maxWidth="1400"/>
+        <VBox alignment="CENTER_LEFT" spacing="12" maxWidth="1400" styleClass="content-box">
+            <children>
+                <Label text="• Большинству программ нужен удобный интерфейс"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• JavaFX создаёт окна, формы, кнопки и графики"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Он превращает алгоритм в полноценное приложение"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Полезен для визуализации данных и моделей"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+            </children>
+        </VBox>
+    </children>
 </VBox>

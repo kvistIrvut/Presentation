@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="18"
+      xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="logic.Slide9Controller"
+      styleClass="root,slide-root">
+    <children>
+        <Label text="Графика и визуализация"
+               styleClass="label-title"
+               wrapText="true"
+               maxWidth="1400"/>
+
+        <VBox alignment="CENTER_LEFT" spacing="12" maxWidth="1400" styleClass="content-box">
+            <children>
+                <Label text="• JavaFX умеет строить графики и диаграммы"
+                       styleClass="label-content" wrapText="true" maxWidth="1400"/>
+                <Label text="• Это полезно для функций, данных и результатов вычислений"
+                       styleClass="label-content" wrapText="true" maxWidth="1400"/>
+                <Label text="• Ниже пример динамического графика функции"
+                       styleClass="label-content" wrapText="true" maxWidth="1400"/>
+            </children>
+        </VBox>
+
+        <HBox alignment="CENTER" spacing="16">
+            <children>
+                <Button text="y = x²" onAction="#showQuadratic"
+                        style="button"/>
+                <Button text="y = sin(x)" onAction="#showSine"
+                        style="button"/>
+                <Button text="y = cos(x)" onAction="#showCosine"
+                        style="button"/>
+            </children>
+        </HBox>
+
+        <Label fx:id="formulaLabel"
+               text="Текущая функция: y = x²"
+               styleClass="label-hint"
+               wrapText="true"
+               maxWidth="1200"/>
+
+        <LineChart fx:id="lineChart" animated="false" createSymbols="false"
+                   prefWidth="1100" prefHeight="420" maxWidth="1100" maxHeight="420">
+            <xAxis>
+                <NumberAxis fx:id="xAxis" label="x" lowerBound="-10.0" upperBound="10.0" tickUnit="2.0" autoRanging="false"/>
+            </xAxis>
+            <yAxis>
+                <NumberAxis fx:id="yAxis" label="y" lowerBound="-10.0" upperBound="100.0" tickUnit="10.0" autoRanging="false"/>
+            </yAxis>
+        </LineChart>
+    </children>
+</VBox>

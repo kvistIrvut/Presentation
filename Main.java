@@ -29,6 +29,10 @@ public class Main extends Application {
                 case RIGHT:
                     controller.nextSlide();
                     break;
+
+                case UP:
+                    controller.nextSlide();
+                    break;
                 
                 case ESCAPE:
                     stage.close();

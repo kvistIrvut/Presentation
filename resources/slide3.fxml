@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="18"
+      xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      styleClass="root,slide-root">
+    <children>
+        <Label text="Что такое JavaFX?"
+               styleClass="label-title"
+               wrapText="true"
+               maxWidth="1400"/>
+        <VBox alignment="CENTER_LEFT" spacing="12" maxWidth="1400" styleClass="content-box">
+            <children>
+                <Label text="• JavaFX — платформа для разработки GUI на Java"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Она пришла на смену Swing и AWT"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Поддерживает интерфейс, графику и события"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="• Подходит для учебных и настольных приложений"
+                       styleClass="label-content"
+                       wrapText="true"
+                       maxWidth="1400"/>
+            </children>
+        </VBox>
+    </children>
+</VBox>

@@ -1,18 +1,56 @@
 .root {
-    -fx-background-color: linear-gradient(to bottom, #0f12ca 0%, #0e0520 100%);
+    -fx-background-color: linear-gradient(to bottom, #f5f7fa, #c3cfe2);
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-padding: 2em;
 }
 
 .label-title {
-    -fx-font-size: 36px;
-    -fx-text-fill: white;
+    -fx-font-size: 6em;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 0 0 2em 0;
+}
+
+.label-subtitle {
+    -fx-font-size: 6em;
+    -fx-text-fill: #34495e;
+    -fx-wrap-text: true;
 }
 
 .label-content {
-    -fx-font-size: 20px;
-    -fx-text-fill: #cccccc;
+    -fx-font-size: 4em;
+    -fx-text-fill: #34495e;
+    -fx-wrap-text: true;
 }
 
-.button {
-    -fx-background-color: #3a86ff;
-    -fx-text-fill: white;
+.label-hint {
+    -fx-font-size: 3em;
+    -fx-text-fill: #2980b9;
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+    -fx-padding: 2em 0 0 0;
+}
+
+.label-code {
+    -fx-font-size: 4em;
+    -fx-text-fill: #1f2d3a;
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-wrap-text: true;
+}
+
+.content-box {
+    -fx-spacing: 4em;
+    -fx-fill-width: true;
+    -fx-max-width: 100em;
+}
+
+.slide-root {
+    -fx-alignment: CENTER;
+    -fx-spacing: 4em;
+    -fx-fill-width: true;
+}
+
+.button{
+    -fx-font-size: 3em;
+    -fx-padding: 1.5px 3em;
 }

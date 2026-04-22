@@ -19,8 +19,18 @@ public class MainController {
     
 
     private final String[] slides = {
-            "/resources/slide1.fxml",
-            "/resources/slide2.fxml"
+        "/resources/slide1.fxml",
+        "/resources/slide2.fxml",
+        "/resources/slide3.fxml",
+        "/resources/slide4.fxml",
+        "/resources/slide5.fxml",
+        "/resources/slide6.fxml",
+        "/resources/slide7.fxml",
+        "/resources/slide8.fxml",
+        "/resources/slide9.fxml",
+        "/resources/slide10.fxml",
+        "/resources/slide11.fxml",
+        "/resources/slide12.fxml",
     };
 
    

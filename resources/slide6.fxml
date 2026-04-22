@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="14"
+      xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      styleClass="root,slide-root">
+    <children>
+        <Label text="Пример кода"
+               styleClass="label-title"
+               wrapText="true"
+               maxWidth="1400"/>
+        <VBox alignment="CENTER_LEFT" spacing="6" maxWidth="1400">
+            <children>
+                <Label text="public class HelloFX extends Application {"
+                       styleClass="label-code"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="    public void start(Stage stage) {"
+                       styleClass="label-code"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="        Button btn = new Button(&quot;Нажми меня&quot;);"
+                       styleClass="label-code"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="        StackPane root = new StackPane(btn);"
+                       styleClass="label-code"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="        Scene scene = new Scene(root, 300, 200);"
+                       styleClass="label-code"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="        stage.setScene(scene);"
+                       styleClass="label-code"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="        stage.show();"
+                       styleClass="label-code"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="    }"
+                       styleClass="label-code"
+                       wrapText="true"
+                       maxWidth="1400"/>
+                <Label text="}"
+                       styleClass="label-code"
+                       wrapText="true"
+                       maxWidth="1400"/>
+            </children>
+        </VBox>
+    </children>
+</VBox>
